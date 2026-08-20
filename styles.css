@@ -1,0 +1,57 @@
+body{
+    background-color: bisque;
+}
+
+.title{
+    justify-content: center;
+    display: flex;
+}
+
+.container-name-card{
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+}
+
+.name-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid brown;
+    max-width: 200px;
+    min-width: 200px;
+    margin: 50px;
+    padding: 10px;
+    border-radius: 15px;
+}
+
+.my-mine {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.my-mine img {
+    align-items: center;
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.criteria{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+}
+
+td, table{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid brown;
+}
+
+
